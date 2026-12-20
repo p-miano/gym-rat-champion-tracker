@@ -22,6 +22,7 @@ export type Database = {
           details: Json | null
           year: number
         }
+        ComputedFields: never
         Insert: {
           athlete_id: string
           award_key: string
@@ -58,6 +59,7 @@ export type Database = {
           profile_picture_url: string | null
           show_google_photo: boolean
         }
+        ComputedFields: never
         Insert: {
           claimed_by_user_id?: string | null
           created_at?: string
@@ -103,6 +105,7 @@ export type Database = {
           reactions: string[]
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           activity_type?: string | null
           athlete_id: string
@@ -172,6 +175,7 @@ export type Database = {
           total_distance_km: number
           total_minutes: number
         }
+        ComputedFields: never
         Insert: {
           active_days?: number
           athlete_id: string
@@ -221,6 +225,7 @@ export type Database = {
           source_id: number | null
           year: number
         }
+        ComputedFields: never
         Insert: {
           created_by?: string | null
           id?: string
@@ -249,6 +254,7 @@ export type Database = {
           linked_athlete_id: string | null
           onboarded_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           full_name?: string | null
@@ -279,6 +285,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -299,6 +306,7 @@ export type Database = {
           gymrats_group_id: number
           label: string | null
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           added_by?: string | null
@@ -321,6 +329,7 @@ export type Database = {
           gymrats_group_id: number
           name: string
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           gymrats_group_id: number
